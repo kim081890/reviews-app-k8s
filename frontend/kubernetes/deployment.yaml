@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: frontend-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: reviews-frontend
+  template:
+    metadata:
+      labels:
+        app: reviews-frontend
+    spec:
+      containers:
+        - name: frontend
+          image: 062700375448.dkr.ecr.us-east-1.amazonaws.com/reviews-frontend:2.0
+          ports:
+            - containerPort: 80

@@ -1,4 +1,4 @@
-var baseUrl = 'http://reviews-api.example.com:80'; // Address for the backend/API server
+var baseUrl = 'http://a1809aff45c2848e88caa86f343265c0-1110795727.us-east-1.elb.amazonaws.com'; // Address for the backend/API server
 
 // Add product
 $("#product-form").submit(function (e) {
